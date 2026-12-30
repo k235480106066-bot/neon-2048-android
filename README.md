@@ -4,6 +4,12 @@
 
 > Xem nhật ký thực hiện chi tiết kèm ảnh chụp toàn màn hình từng bước tại: **[`nhatky.md`](./nhatky.md)**
 
+## Hình ảnh sản phẩm chạy thực tế
+
+| Toàn màn hình Android Studio & Máy ảo | Cận cảnh màn hình chơi Neon 2048 |
+| :---: | :---: |
+| <img src="images/05-app-chay-tren-may-ao.png" width="540" alt="Android Studio và Emulator chạy Neon 2048" /> | <img src="images/06-choi-thu-neon-2048.png" width="210" alt="Cận cảnh Neon 2048" /> |
+
 ---
 
 ## Tính năng nổi bật
@@ -33,7 +39,8 @@ neon-2048-android/
 │   ├── 02-aistudio-sinh-code.png
 │   ├── 03-push-github.png
 │   ├── 04-android-studio-build.png
-│   └── 05-app-chay-tren-may-ao.png
+│   ├── 05-app-chay-tren-may-ao.png
+│   └── 06-choi-thu-neon-2048.png
 └── app/
     ├── build.gradle.kts
     └── src/
