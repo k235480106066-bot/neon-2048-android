@@ -1,4 +1,4 @@
-# Nhật Ký Thực Hiện Bài Tập Số 2: Vibe Coding Ứng Dụng Android "Neon 2048" Với AI Studio
+# Báo Cáo Bài Tập Số 2: Vibe Coding Ứng Dụng Android "Neon 2048" Với AI Studio
 
 | Thông tin | Chi tiết |
 | :--- | :--- |
