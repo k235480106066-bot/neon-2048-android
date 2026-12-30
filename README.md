@@ -2,7 +2,7 @@
 
 Ứng dụng game giải đố **Neon 2048** trên nền tảng Android với giao diện phong cách **Dark Cyberpunk** phát sáng nổi bật, tương phản cao và hiệu ứng mượt mà. Dự án được thực hiện theo quy trình **Vibe Coding** cùng Gemini & Google AI Studio cho **Bài tập số 2** học phần *Phát triển ứng dụng trên thiết bị di động (Android)*.
 
-> Xem nhật ký thực hiện chi tiết kèm ảnh chụp toàn màn hình từng bước tại: **[`nhatky.md`](./nhatky.md)**
+> Xem báo cáo & nhật ký thực hiện chi tiết kèm ảnh chụp toàn màn hình từng bước tại: **[`baocao.md`](./baocao.md)**
 
 ## Hình ảnh sản phẩm chạy thực tế
 
@@ -33,7 +33,7 @@ neon-2048-android/
 ├── gradle.properties
 ├── gradlew / gradlew.bat
 ├── README.md
-├── nhatky.md
+├── baocao.md
 ├── images/
 │   ├── 01-y-tuong-prompt.png
 │   ├── 02-aistudio-sinh-code.png
